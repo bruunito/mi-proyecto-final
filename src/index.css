@@ -1,0 +1,10 @@
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+/* Updated styles for the About Us section */
+.about-us {
+  color: #ff0000; /* Changed to a more red color */
+}
